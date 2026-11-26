@@ -1030,7 +1030,6 @@ export const ROLE_GROUPS: RoleGroup[] = [
         use: "A quiet separator or panel edge.",
         status: "core",
       },
-
       {
         token: "border-message-thread",
         variable: "--border-message-thread",
